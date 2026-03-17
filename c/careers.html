@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head><script>if(!sessionStorage.getItem("ag_auth"))window.location.href=window.location.pathname.includes("/c/")?"../gate.html":"gate.html";</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | Aspen Grove Developments</title>
+    <meta name="description" content="Join the Aspen Grove Developments team. View open positions in construction, project management, and more in Winnipeg, MB.">
+    <link rel="canonical" href="https://aspengrovedevelopments.com/careers">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Careers | Aspen Grove Developments">
+    <meta property="og:description" content="Build extraordinary homes with an extraordinary team. View open positions at Aspen Grove Developments.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aspengrovedevelopments.com/careers">
+    <meta property="og:locale" content="en_CA">
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+    <style>
+        /* ============================================
+           DESIGN SYSTEM: "Warm Luxury"
+           Version C: Refined Current
+           Base unit: 8px
+           Type scale: 1.333 (Perfect Fourth)
+           Color: 60% cream/white, 30% charcoal, 10% green
+           ============================================ */
+
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            /* Spacing - 8px grid */
+            --s-1: 4px;   --s-2: 8px;   --s-3: 12px;
+            --s-4: 16px;  --s-5: 24px;  --s-6: 32px;
+            --s-7: 48px;  --s-8: 64px;  --s-9: 96px;
+            --s-10: 128px;
+
+            /* Palette: 60/30/10 */
+            --cream: #faf9f6;
+            --cream-warm: #f5f3ee;
+            --white: #ffffff;
+            --charcoal: #1c1c1c;
+            --gray-700: #3d3d3d;
+            --gray-500: #5c5c5c;
+            --gray-400: #7a7a7a;
+            --gray-300: #a8a8a8;
+            --gray-200: #d4d4d4;
+            --gray-100: #ededed;
+            --green: #7d9a2f;
+            --green-light: #96b33e;
+            --green-dark: #5f7623;
+            --green-muted: #d6e2a8;
+            --green-subtle: #eef2dd;
+
+            /* Typography - Perfect Fourth 1.333 */
+            --t-xs: 0.75rem;  --t-sm: 0.875rem; --t-base: 1rem;
+            --t-md: 1.125rem; --t-lg: 1.333rem; --t-xl: 1.777rem;
+            --t-2xl: 2.369rem; --t-3xl: 3.157rem; --t-hero: clamp(2.8rem, 6vw, 4.2rem);
+
+            --ff-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --ff-serif: 'Playfair Display', Georgia, serif;
+
+            --radius-sm: 8px;  --radius-md: 12px;
+            --radius-lg: 16px; --radius-xl: 24px;
+
+            --shadow-soft: 0 2px 12px rgba(0,0,0,0.04);
+            --shadow-md: 0 4px 20px rgba(0,0,0,0.06);
+            --shadow-lg: 0 8px 40px rgba(0,0,0,0.08);
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: var(--ff-sans);
+            background: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container { max-width: 1140px; margin: 0 auto; padding: 0 var(--s-5); }
+        .container-narrow { max-width: 900px; margin: 0 auto; padding: 0 var(--s-5); }
+
+        /* ===== NAVIGATION ===== */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            background: rgba(250,249,246,0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .nav.scrolled {
+            border-color: var(--gray-200);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .nav-inner {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 var(--s-5);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: var(--s-3);
+            text-decoration: none;
+            color: var(--charcoal);
+        }
+
+        .nav-logo-mark {
+            width: 36px;
+            height: 36px;
+            background: var(--green);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .nav-logo-mark svg { width: 18px; height: 18px; }
+
+        .nav-logo-name {
+            font-family: var(--ff-serif);
+            font-size: 1.05rem;
+            font-weight: 600;
+            line-height: 1.2;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-logo-sub {
+            font-family: var(--ff-sans);
+            font-size: 0.6rem;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--gray-400);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: var(--s-6);
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: var(--t-xs);
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--gray-500);
+            text-decoration: none;
+            transition: color 0.2s;
+            padding: var(--s-2) 0;
+        }
+
+        .nav-links a:hover { color: var(--charcoal); }
+        .nav-links a.active { color: var(--charcoal); }
+
+        .nav-links .nav-cta {
+            padding: 10px 22px;
+            background: var(--green);
+            color: var(--white);
+            border-radius: 100px;
+            transition: background 0.2s;
+        }
+
+        .nav-links .nav-cta:hover { background: var(--green-dark); color: var(--white); }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: var(--s-2);
+            color: var(--charcoal);
+            min-width: 44px;
+            min-height: 44px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .nav-toggle { display: flex; }
+            .nav-links.open {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 72px;
+                left: 0;
+                right: 0;
+                background: var(--cream);
+                padding: var(--s-5);
+                gap: var(--s-4);
+                border-bottom: 1px solid var(--gray-200);
+                box-shadow: var(--shadow-md);
+            }
+        }
+
+        /* ===== PAGE HEADER ===== */
+        .page-header {
+            min-height: 50vh;
+            display: flex;
+            align-items: center;
+            background: var(--charcoal);
+            padding-top: 72px;
+            position: relative;
+        }
+
+        .page-header-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: var(--s-9) var(--s-5);
+        }
+
+        .page-header .hero-eyebrow {
+            display: inline-block;
+            font-size: var(--t-xs);
+            font-weight: 500;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--green-light);
+            margin-bottom: var(--s-5);
+            padding-bottom: var(--s-4);
+            border-bottom: 1px solid rgba(150,179,62,0.3);
+        }
+
+        .page-header h1 {
+            font-family: var(--ff-serif);
+            font-size: var(--t-hero);
+            font-weight: 500;
+            line-height: 1.1;
+            color: var(--white);
+            max-width: 680px;
+            margin-bottom: var(--s-5);
+            letter-spacing: -0.02em;
+        }
+
+        .page-header-desc {
+            font-size: var(--t-md);
+            color: rgba(255,255,255,0.65);
+            max-width: 500px;
+            line-height: 1.75;
+            font-weight: 300;
+        }
+
+        /* ===== SECTIONS ===== */
+        .section { padding: var(--s-9) 0; }
+        .section-lg { padding: var(--s-10) 0; }
+
+        .section-eyebrow {
+            font-size: var(--t-xs);
+            font-weight: 600;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--green);
+            margin-bottom: var(--s-3);
+        }
+
+        .section-heading {
+            font-family: var(--ff-serif);
+            font-size: clamp(1.8rem, 4vw, var(--t-2xl));
+            font-weight: 500;
+            line-height: 1.15;
+            color: var(--charcoal);
+            margin-bottom: var(--s-4);
+            letter-spacing: -0.02em;
+        }
+
+        .section-desc {
+            font-size: var(--t-base);
+            color: var(--gray-500);
+            line-height: 1.75;
+            max-width: 640px;
+        }
+
+        /* ===== INTRO ===== */
+        .intro-text {
+            font-size: var(--t-md);
+            color: var(--gray-500);
+            line-height: 1.85;
+            max-width: 780px;
+        }
+
+        /* ===== POSITIONS LIST ===== */
+        .positions-list {
+            list-style: none;
+        }
+
+        .position-item {
+            padding: var(--s-5) 0;
+            border-bottom: 1px solid var(--gray-200);
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: var(--s-5);
+        }
+
+        .position-item:first-child {
+            border-top: 1px solid var(--gray-200);
+        }
+
+        .position-info {
+            flex: 1;
+        }
+
+        .position-title {
+            font-family: var(--ff-serif);
+            font-size: var(--t-lg);
+            font-weight: 600;
+            color: var(--charcoal);
+            margin-bottom: var(--s-1);
+            line-height: 1.3;
+        }
+
+        .position-location {
+            font-size: var(--t-sm);
+            color: var(--gray-400);
+            margin-bottom: var(--s-2);
+        }
+
+        .position-desc {
+            font-size: var(--t-sm);
+            color: var(--gray-500);
+            line-height: 1.6;
+        }
+
+        .position-action {
+            flex-shrink: 0;
+            align-self: center;
+        }
+
+        .position-action a {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--s-2);
+            font-size: var(--t-sm);
+            font-weight: 600;
+            color: var(--green);
+            text-decoration: none;
+            padding: 10px 20px;
+            border: 1px solid var(--green);
+            border-radius: 100px;
+            transition: all 0.2s;
+            white-space: nowrap;
+            min-height: 44px;
+        }
+
+        .position-action a:hover {
+            background: var(--green);
+            color: var(--white);
+        }
+
+        .position-action svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        @media (max-width: 640px) {
+            .position-item {
+                flex-direction: column;
+                gap: var(--s-3);
+            }
+            .position-action {
+                align-self: flex-start;
+            }
+        }
+
+        /* ===== CTA SECTION ===== */
+        .cta-section {
+            background: var(--cream-warm);
+            padding: var(--s-8) 0;
+            text-align: center;
+        }
+
+        .cta-section .section-heading {
+            margin-bottom: var(--s-3);
+        }
+
+        .cta-section .section-desc {
+            margin: 0 auto var(--s-6);
+            max-width: 540px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--s-2);
+            padding: 14px 28px;
+            border-radius: 100px;
+            font-family: var(--ff-sans);
+            font-size: var(--t-sm);
+            font-weight: 600;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            min-height: 48px;
+            transition: all 0.25s;
+        }
+
+        .btn-primary { background: var(--green); color: var(--white); }
+        .btn-primary:hover { background: var(--green-dark); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(125,154,47,0.3); }
+
+        .btn-arrow { width: 14px; height: 14px; }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--charcoal);
+            color: rgba(255,255,255,0.55);
+            padding: var(--s-8) 0 var(--s-6);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: var(--s-7);
+            margin-bottom: var(--s-7);
+        }
+
+        @media (max-width: 768px) {
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 480px) {
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+
+        .footer-brand {
+            font-family: var(--ff-serif);
+            font-size: var(--t-md);
+            font-weight: 600;
+            color: var(--white);
+            margin-bottom: var(--s-4);
+        }
+
+        .footer-about {
+            font-size: var(--t-sm);
+            line-height: 1.7;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: var(--s-3);
+            margin-top: var(--s-5);
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.45);
+            text-decoration: none;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .footer-social a:hover {
+            border-color: var(--green-light);
+            color: var(--green-light);
+        }
+
+        .footer-heading {
+            font-size: var(--t-xs);
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--white);
+            margin-bottom: var(--s-5);
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: var(--s-3);
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.45);
+            text-decoration: none;
+            font-size: var(--t-sm);
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover { color: var(--white); }
+        .footer-links li { color: rgba(255,255,255,0.45); font-size: var(--t-sm); }
+
+        .footer-bar {
+            border-top: 1px solid rgba(255,255,255,0.06);
+            padding-top: var(--s-5);
+            font-size: var(--t-xs);
+            color: rgba(255,255,255,0.3);
+        }
+
+        /* ===== ANIMATIONS ===== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        .reveal-d1 { transition-delay: 0.1s; }
+        .reveal-d2 { transition-delay: 0.2s; }
+
+        /* ===== BACK TO TOP ===== */
+        .top-btn {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 44px;
+            height: 44px;
+            background: var(--green);
+            color: var(--white);
+            border: none;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s, visibility 0.3s, transform 0.2s;
+            z-index: 99;
+        }
+
+        .top-btn.show { opacity: 1; visibility: visible; }
+        .top-btn:hover { transform: translateY(-2px); }
+    </style>
+</head>
+<body>
+
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo" aria-label="Aspen Grove Developments home">
+                <div class="nav-logo-mark">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2L2 22h20L12 2z"/><path d="M12 8L6 22h12L12 8z"/>
+                    </svg>
+                </div>
+                <div>
+                    <div class="nav-logo-name">Aspen Grove</div>
+                    <div class="nav-logo-sub">Developments</div>
+                </div>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+            <ul class="nav-links" role="menubar">
+                <li><a href="about.html" role="menuitem">Who We Are</a></li>
+                <li><a href="gallery.html" role="menuitem">Gallery</a></li>
+                <li><a href="careers.html" class="active" role="menuitem">Careers</a></li>
+                <li><a href="contact.html" class="nav-cta" role="menuitem">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <div class="hero-eyebrow">Join Our Team</div>
+            <h1>Careers</h1>
+            <p class="page-header-desc">Build extraordinary homes with an extraordinary team.</p>
+        </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="section">
+        <div class="container-narrow">
+            <div class="reveal">
+                <p class="intro-text">Aspen Grove Developments is always looking for talented individuals who share our passion for quality craftsmanship and client-focused service. We offer competitive compensation, a collaborative work environment, and the opportunity to work on Winnipeg's finest custom homes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Open Positions -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container-narrow">
+            <div class="section-eyebrow reveal">Open Positions</div>
+            <h2 class="section-heading reveal reveal-d1">Current Opportunities</h2>
+
+            <ul class="positions-list">
+                <li class="position-item reveal">
+                    <div class="position-info">
+                        <div class="position-title">VP &amp; General Manager</div>
+                        <div class="position-location">Garnet Construction &middot; Winnipeg, MB</div>
+                        <div class="position-desc">Lead daily operations including sales, estimating, scheduling, and project delivery.</div>
+                    </div>
+                    <div class="position-action">
+                        <a href="mailto:info@aspengrovedevelopments.com?subject=Application%20%E2%80%93%20VP%20%26%20General%20Manager">
+                            Apply
+                            <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </li>
+
+                <li class="position-item reveal">
+                    <div class="position-info">
+                        <div class="position-title">Estimator / Purchaser</div>
+                        <div class="position-location">Winnipeg, MB</div>
+                        <div class="position-desc">Manage tendering, bidding, and procurement processes.</div>
+                    </div>
+                    <div class="position-action">
+                        <a href="mailto:info@aspengrovedevelopments.com?subject=Application%20%E2%80%93%20Estimator%20%2F%20Purchaser">
+                            Apply
+                            <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </li>
+
+                <li class="position-item reveal">
+                    <div class="position-info">
+                        <div class="position-title">Scheduler</div>
+                        <div class="position-location">Winnipeg, MB</div>
+                        <div class="position-desc">Develop and maintain project schedules across multiple builds.</div>
+                    </div>
+                    <div class="position-action">
+                        <a href="mailto:info@aspengrovedevelopments.com?subject=Application%20%E2%80%93%20Scheduler">
+                            Apply
+                            <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </li>
+
+                <li class="position-item reveal">
+                    <div class="position-info">
+                        <div class="position-title">Project Manager</div>
+                        <div class="position-location">Winnipeg, MB</div>
+                        <div class="position-desc">Oversee project planning, budget management, and client relations.</div>
+                    </div>
+                    <div class="position-action">
+                        <a href="mailto:info@aspengrovedevelopments.com?subject=Application%20%E2%80%93%20Project%20Manager">
+                            Apply
+                            <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </li>
+
+                <li class="position-item reveal">
+                    <div class="position-info">
+                        <div class="position-title">Project Coordinator</div>
+                        <div class="position-location">Winnipeg, MB</div>
+                        <div class="position-desc">Support project managers with scheduling, budgeting, and documentation.</div>
+                    </div>
+                    <div class="position-action">
+                        <a href="mailto:info@aspengrovedevelopments.com?subject=Application%20%E2%80%93%20Project%20Coordinator">
+                            Apply
+                            <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </li>
+
+                <li class="position-item reveal">
+                    <div class="position-info">
+                        <div class="position-title">Site Supervisor</div>
+                        <div class="position-location">Winnipeg, MB</div>
+                        <div class="position-desc">Supervise on-site construction, ensuring work meets plans and building codes.</div>
+                    </div>
+                    <div class="position-action">
+                        <a href="mailto:info@aspengrovedevelopments.com?subject=Application%20%E2%80%93%20Site%20Supervisor">
+                            Apply
+                            <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </li>
+
+                <li class="position-item reveal">
+                    <div class="position-info">
+                        <div class="position-title">Carpenter</div>
+                        <div class="position-location">Winnipeg, MB &middot; $28&ndash;$35/hr</div>
+                        <div class="position-desc">Perform finish carpentry including door installation, trim, and detailed woodwork.</div>
+                    </div>
+                    <div class="position-action">
+                        <a href="mailto:info@aspengrovedevelopments.com?subject=Application%20%E2%80%93%20Carpenter">
+                            Apply
+                            <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container-narrow reveal">
+            <h2 class="section-heading">Don't see a fit?</h2>
+            <p class="section-desc">We're always interested in hearing from talented people. Send us your resume and tell us what you're passionate about.</p>
+            <a href="mailto:info@aspengrovedevelopments.com?subject=General%20Career%20Inquiry" class="btn btn-primary">
+                Get in Touch
+                <svg class="btn-arrow" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">Aspen Grove Developments</div>
+                    <p class="footer-about">A small "boutique", vertically-integrated, residential design-builder based in Winnipeg, Manitoba with projects across Canada and the United States.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/aspengrovedevelopments/" target="_blank" rel="noopener" aria-label="Follow Aspen Grove on Instagram">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/aspengrovedevelopments/" target="_blank" rel="noopener" aria-label="Follow Aspen Grove on Facebook">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/homebrand_by_aspengrove/" target="_blank" rel="noopener" aria-label="HomeBrand by Aspen Grove on Instagram">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer-heading">Navigate</div>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Who We Are</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-heading">Brands</div>
+                    <ul class="footer-links">
+                        <li><a href="https://aspengrovedevelopments.com/homebrand/" target="_blank" rel="noopener">HomeBrand</a></li>
+                        <li><a href="https://garnetconstruction.ca" target="_blank" rel="noopener">Garnet Construction</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-heading">Contact</div>
+                    <ul class="footer-links">
+                        <li><a href="tel:+12042960649">204.296.0649</a></li>
+                        <li><a href="mailto:info@aspengrovedevelopments.com">info@aspengrove...</a></li>
+                        <li>3676 Roblin Blvd</li>
+                        <li>Winnipeg, MB R3R 0E1</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bar">&copy; 2026 Aspen Grove Developments. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <button class="top-btn" aria-label="Back to top" onclick="window.scrollTo({top:0})">
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M8 13V3m0 0L4 7m4-4l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <script>
+        // Scroll effects
+        const nav = document.querySelector('.nav');
+        const topBtn = document.querySelector('.top-btn');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('scrolled', window.scrollY > 10);
+            topBtn.classList.toggle('show', window.scrollY > 600);
+        }, { passive: true });
+
+        // Mobile menu
+        const toggle = document.querySelector('.nav-toggle');
+        const links = document.querySelector('.nav-links');
+        toggle.addEventListener('click', () => {
+            const open = links.classList.toggle('open');
+            toggle.setAttribute('aria-expanded', open);
+        });
+        links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+            links.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+        }));
+
+        // Reveal on scroll
+        const obs = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+        document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    </script>
+</body>
+</html>

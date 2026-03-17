@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head><script>if(!sessionStorage.getItem("ag_auth"))window.location.href=window.location.pathname.includes("/c/")?"../gate.html":"gate.html";</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspen Grove Developments | Thoughtfully Created Luxury Urban Homes | Winnipeg, MB</title>
+    <meta name="description" content="Aspen Grove Developments is a boutique, vertically-integrated residential design-builder in Winnipeg, Manitoba. Full design, construction, project management, and real estate services.">
+    <link rel="canonical" href="https://aspengrovedevelopments.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Aspen Grove Developments | Luxury Urban Homes">
+    <meta property="og:description" content="Boutique residential design-builder in Winnipeg, Manitoba. Full design, interior design, construction & project management.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aspengrovedevelopments.com/">
+    <meta property="og:image" content="https://aspengrovedevelopments.com/wp-content/uploads/2023/07/waterloo2-1678344928_571_0__HDR6638.jpg">
+    <meta property="og:locale" content="en_CA">
+    <meta property="og:site_name" content="Aspen Grove Developments">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Aspen Grove Developments | Luxury Urban Homes">
+    <meta name="twitter:description" content="Boutique residential design-builder in Winnipeg, Manitoba.">
+    <meta name="twitter:image" content="https://aspengrovedevelopments.com/wp-content/uploads/2023/07/waterloo2-1678344928_571_0__HDR6638.jpg">
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+    <!-- Structured Data: LocalBusiness -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "HomeAndConstructionBusiness",
+        "name": "Aspen Grove Developments",
+        "description": "Boutique, vertically-integrated, residential design-builder offering full design, interior design, construction & project management, post occupancy care, and real estate services.",
+        "url": "https://aspengrovedevelopments.com",
+        "telephone": "+1-204-296-0649",
+        "email": "info@aspengrovedevelopments.com",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3676 Roblin Blvd",
+            "addressLocality": "Winnipeg",
+            "addressRegion": "MB",
+            "postalCode": "R3R 0E1",
+            "addressCountry": "CA"
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+            "opens": "09:00",
+            "closes": "18:00"
+        },
+        "sameAs": [
+            "https://www.instagram.com/aspengrovedevelopments/",
+            "https://www.facebook.com/aspengrovedevelopments/"
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "5",
+            "reviewCount": "11"
+        }
+    }
+    </script>
+
+    <style>
+        /* ============================================
+           DESIGN SYSTEM: "Warm Luxury"
+           Version C: Multi-Page Homepage
+           Base unit: 8px
+           Type scale: 1.333 (Perfect Fourth)
+           ============================================ */
+
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --s-1: 4px;   --s-2: 8px;   --s-3: 12px;
+            --s-4: 16px;  --s-5: 24px;  --s-6: 32px;
+            --s-7: 48px;  --s-8: 64px;  --s-9: 96px;
+            --s-10: 128px;
+
+            --cream: #faf9f6;
+            --white: #ffffff;
+            --charcoal: #1c1c1c;
+            --gray-500: #5c5c5c;
+            --gray-400: #7a7a7a;
+            --gray-200: #d4d4d4;
+            --green: #7d9a2f;
+            --green-light: #96b33e;
+            --green-dark: #5f7623;
+            --green-subtle: #eef2dd;
+
+            --t-xs: 0.75rem;  --t-sm: 0.875rem; --t-base: 1rem;
+            --t-md: 1.125rem; --t-lg: 1.333rem; --t-xl: 1.777rem;
+            --t-2xl: 2.369rem; --t-3xl: 3.157rem; --t-hero: clamp(2.8rem, 6vw, 4.2rem);
+
+            --ff-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --ff-serif: 'Playfair Display', Georgia, serif;
+
+            --shadow-soft: 0 2px 12px rgba(0,0,0,0.04);
+            --shadow-md: 0 4px 20px rgba(0,0,0,0.06);
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: var(--ff-sans);
+            background: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container { max-width: 1140px; margin: 0 auto; padding: 0 var(--s-5); }
+
+        /* ===== NAVIGATION ===== */
+        .nav {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 100;
+            background: rgba(250,249,246,0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .nav.scrolled {
+            border-color: var(--gray-200);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .nav-inner {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 var(--s-5);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: var(--s-3);
+            text-decoration: none;
+            color: var(--charcoal);
+        }
+
+        .nav-logo-mark {
+            width: 36px; height: 36px;
+            background: var(--green);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .nav-logo-mark svg { width: 18px; height: 18px; }
+
+        .nav-logo-name {
+            font-family: var(--ff-serif);
+            font-size: 1.05rem;
+            font-weight: 600;
+            line-height: 1.2;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-logo-sub {
+            font-family: var(--ff-sans);
+            font-size: 0.6rem;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--gray-400);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: var(--s-6);
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: var(--t-xs);
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--gray-500);
+            text-decoration: none;
+            transition: color 0.2s;
+            padding: var(--s-2) 0;
+        }
+
+        .nav-links a:hover { color: var(--charcoal); }
+
+        .nav-links .nav-cta {
+            padding: 10px 22px;
+            background: var(--green);
+            color: var(--white);
+            border-radius: 100px;
+            transition: background 0.2s;
+        }
+
+        .nav-links .nav-cta:hover { background: var(--green-dark); color: var(--white); }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: var(--s-2);
+            color: var(--charcoal);
+            min-width: 44px;
+            min-height: 44px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .nav-toggle { display: flex; }
+            .nav-links.open {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 72px;
+                left: 0; right: 0;
+                background: var(--cream);
+                padding: var(--s-5);
+                gap: var(--s-4);
+                border-bottom: 1px solid var(--gray-200);
+                box-shadow: var(--shadow-md);
+            }
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background: var(--charcoal);
+            padding-top: 72px;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('https://aspengrovedevelopments.com/wp-content/uploads/2023/07/waterloo2-1678344928_571_0__HDR6638.jpg');
+            background-size: cover;
+            background-position: center 40%;
+            opacity: 0.35;
+        }
+
+        .hero-video {
+            position: absolute;
+            inset: 0;
+            width: 100%; height: 100%;
+            object-fit: cover;
+            opacity: 0.35;
+            z-index: 0;
+        }
+
+        .hero-video + .hero-bg { display: none; }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(160deg, rgba(28,28,28,0.88) 0%, rgba(28,28,28,0.45) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: var(--s-8) var(--s-5);
+        }
+
+        .hero-eyebrow {
+            font-size: var(--t-xs);
+            font-weight: 500;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--green-light);
+            margin-bottom: var(--s-4);
+        }
+
+        .hero h1 {
+            font-family: var(--ff-serif);
+            font-size: var(--t-hero);
+            font-weight: 500;
+            line-height: 1.1;
+            color: var(--white);
+            max-width: 680px;
+            margin-bottom: var(--s-5);
+            letter-spacing: -0.02em;
+        }
+
+        .hero-desc {
+            font-size: var(--t-md);
+            color: var(--gray-200);
+            max-width: 520px;
+            line-height: 1.7;
+            margin-bottom: var(--s-7);
+        }
+
+        .hero-actions { display: flex; gap: var(--s-4); flex-wrap: wrap; }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--s-2);
+            padding: 14px 32px;
+            background: var(--green);
+            color: var(--white);
+            font-family: var(--ff-sans);
+            font-size: var(--t-sm);
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-primary:hover { background: var(--green-dark); }
+
+        .btn-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--s-2);
+            padding: 14px 32px;
+            background: transparent;
+            color: var(--white);
+            font-family: var(--ff-sans);
+            font-size: var(--t-sm);
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            text-decoration: none;
+            border: 1px solid rgba(255,255,255,0.3);
+            cursor: pointer;
+            transition: border-color 0.2s, background 0.2s;
+        }
+
+        .btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,0.06); }
+
+        /* ===== SHARED SECTION STYLES ===== */
+        .section { padding: var(--s-9) 0; }
+        .section-cream { background: var(--cream); }
+        .section-white { background: var(--white); }
+
+        .eyebrow {
+            font-size: var(--t-xs);
+            font-weight: 500;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--green);
+            margin-bottom: var(--s-3);
+        }
+
+        .section-heading {
+            font-family: var(--ff-serif);
+            font-size: var(--t-2xl);
+            font-weight: 500;
+            line-height: 1.15;
+            color: var(--charcoal);
+            letter-spacing: -0.02em;
+            margin-bottom: var(--s-5);
+        }
+
+        /* ===== ABOUT SNIPPET ===== */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--s-8);
+            align-items: center;
+        }
+
+        .about-text p {
+            font-size: var(--t-base);
+            color: var(--gray-500);
+            line-height: 1.75;
+            margin-bottom: var(--s-5);
+        }
+
+        .text-link {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--s-2);
+            font-size: var(--t-sm);
+            font-weight: 500;
+            color: var(--green);
+            text-decoration: none;
+            letter-spacing: 0.04em;
+            transition: gap 0.2s;
+        }
+
+        .text-link:hover { gap: var(--s-3); }
+
+        .text-link svg { width: 16px; height: 16px; transition: transform 0.2s; }
+        .text-link:hover svg { transform: translateX(2px); }
+
+        .about-img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 4px;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: var(--s-6);
+            }
+            .about-img { height: 300px; }
+        }
+
+        /* ===== SERVICES ===== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--s-5);
+            margin-top: var(--s-6);
+        }
+
+        .service-card {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--s-4);
+            padding: var(--s-5);
+            background: var(--white);
+            border-left: 3px solid var(--green);
+        }
+
+        .service-icon {
+            flex-shrink: 0;
+            width: 40px; height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--green);
+        }
+
+        .service-icon svg { width: 24px; height: 24px; }
+
+        .service-card h3 {
+            font-family: var(--ff-sans);
+            font-size: var(--t-sm);
+            font-weight: 600;
+            margin-bottom: var(--s-1);
+            color: var(--charcoal);
+        }
+
+        .service-card p {
+            font-size: var(--t-sm);
+            color: var(--gray-500);
+            line-height: 1.5;
+        }
+
+        @media (max-width: 768px) {
+            .services-grid { grid-template-columns: 1fr; }
+        }
+
+        /* ===== FEATURED PROJECTS ===== */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--s-5);
+            margin-top: var(--s-6);
+        }
+
+        .project-card {
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+        }
+
+        .project-card img {
+            width: 100%; height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .project-card:hover img { transform: scale(1.04); }
+
+        .project-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(28,28,28,0.7) 0%, transparent 50%);
+            display: flex;
+            align-items: flex-end;
+            padding: var(--s-5);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .project-card:hover .project-overlay { opacity: 1; }
+
+        .project-overlay span {
+            font-family: var(--ff-serif);
+            font-size: var(--t-lg);
+            font-weight: 500;
+            color: var(--white);
+        }
+
+        .projects-cta {
+            text-align: center;
+            margin-top: var(--s-7);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--s-2);
+            padding: 14px 32px;
+            background: var(--charcoal);
+            color: var(--white);
+            font-family: var(--ff-sans);
+            font-size: var(--t-sm);
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+
+        .btn-secondary:hover { background: #2a2a2a; }
+
+        @media (max-width: 768px) {
+            .projects-grid {
+                grid-template-columns: 1fr;
+                gap: var(--s-4);
+            }
+            .project-overlay { opacity: 1; }
+        }
+
+        /* ===== TESTIMONIAL ===== */
+        .testimonial {
+            background: var(--charcoal);
+            padding: var(--s-10) 0;
+            text-align: center;
+        }
+
+        .testimonial blockquote {
+            font-family: var(--ff-serif);
+            font-size: clamp(1.4rem, 3vw, var(--t-2xl));
+            font-style: italic;
+            font-weight: 400;
+            line-height: 1.5;
+            color: var(--white);
+            max-width: 800px;
+            margin: 0 auto var(--s-6);
+        }
+
+        .testimonial cite {
+            font-family: var(--ff-sans);
+            font-size: var(--t-sm);
+            font-style: normal;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--green-light);
+        }
+
+        /* ===== CERTIFICATIONS ===== */
+        .certs { padding: var(--s-8) 0; background: var(--cream); }
+
+        .certs-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--s-7);
+            flex-wrap: wrap;
+        }
+
+        .certs-row img {
+            height: 48px;
+            width: auto;
+            object-fit: contain;
+            filter: grayscale(100%);
+            opacity: 0.5;
+            transition: filter 0.3s, opacity 0.3s;
+        }
+
+        .certs-row img:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .certs-row { gap: var(--s-5); }
+            .certs-row img { height: 36px; }
+        }
+
+        /* ===== CTA BANNER ===== */
+        .cta-banner {
+            background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+            padding: var(--s-9) 0;
+            text-align: center;
+        }
+
+        .cta-banner h2 {
+            font-family: var(--ff-serif);
+            font-size: var(--t-2xl);
+            font-weight: 500;
+            color: var(--white);
+            margin-bottom: var(--s-6);
+            letter-spacing: -0.02em;
+        }
+
+        .btn-white {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--s-2);
+            padding: 14px 32px;
+            background: var(--white);
+            color: var(--green-dark);
+            font-family: var(--ff-sans);
+            font-size: var(--t-sm);
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-decoration: none;
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .btn-white:hover { background: var(--cream); transform: translateY(-1px); }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--charcoal);
+            padding: var(--s-9) 0 var(--s-6);
+            color: rgba(255,255,255,0.6);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+            gap: var(--s-7);
+            margin-bottom: var(--s-8);
+        }
+
+        .footer-brand-desc {
+            font-size: var(--t-sm);
+            line-height: 1.7;
+            margin-top: var(--s-4);
+            margin-bottom: var(--s-5);
+        }
+
+        .footer-social {
+            display: flex;
+            gap: var(--s-3);
+        }
+
+        .footer-social a {
+            width: 40px; height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255,255,255,0.15);
+            color: rgba(255,255,255,0.6);
+            text-decoration: none;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .footer-social a:hover {
+            border-color: var(--green);
+            color: var(--green-light);
+        }
+
+        .footer-social a svg { width: 18px; height: 18px; }
+
+        .footer h4 {
+            font-family: var(--ff-sans);
+            font-size: var(--t-xs);
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--white);
+            margin-bottom: var(--s-4);
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: var(--s-3);
+        }
+
+        .footer-links a {
+            font-size: var(--t-sm);
+            color: rgba(255,255,255,0.6);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover { color: var(--white); }
+
+        .footer-contact-item {
+            font-size: var(--t-sm);
+            margin-bottom: var(--s-3);
+            line-height: 1.5;
+        }
+
+        .footer-contact-item a {
+            color: rgba(255,255,255,0.6);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer-contact-item a:hover { color: var(--white); }
+
+        .footer-bar {
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding-top: var(--s-5);
+            font-size: var(--t-xs);
+            color: rgba(255,255,255,0.35);
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: var(--s-6);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+
+        /* ===== BACK TO TOP ===== */
+        .back-top {
+            position: fixed;
+            bottom: var(--s-6);
+            right: var(--s-6);
+            width: 44px; height: 44px;
+            background: var(--charcoal);
+            color: var(--white);
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s, background 0.2s;
+            z-index: 50;
+        }
+
+        .back-top.visible { opacity: 1; pointer-events: auto; }
+        .back-top:hover { background: var(--green); }
+        .back-top svg { width: 20px; height: 20px; }
+
+        /* ===== REVEAL ANIMATIONS ===== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-mark">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3L4 14h4v7h8v-7h4L12 3z"/>
+                    </svg>
+                </div>
+                <div>
+                    <div class="nav-logo-name">Aspen Grove</div>
+                    <div class="nav-logo-sub">Developments</div>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="about.html">Who We Are</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <line x1="3" y1="12" x2="21" y2="12"/>
+                    <line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <video class="hero-video" autoplay muted loop playsinline poster="https://aspengrovedevelopments.com/wp-content/uploads/2023/07/waterloo2-1678344928_571_0__HDR6638.jpg">
+            <source src="https://aspengrovedevelopments.com/wp-content/uploads/2023/07/Harvard-Full-Video-720.mp4" type="video/mp4">
+        </video>
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Winnipeg's Boutique Design-Builder</p>
+            <h1>Thoughtfully Created Luxury Urban Homes</h1>
+            <p class="hero-desc">Full design, construction, project management, and real estate services. Vertically integrated. Uncompromisingly detailed.</p>
+            <div class="hero-actions">
+                <a href="gallery.html" class="btn-primary">View Our Work</a>
+                <a href="contact.html" class="btn-outline">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SNIPPET -->
+    <section class="section section-white">
+        <div class="container">
+            <div class="about-grid reveal">
+                <div class="about-text">
+                    <p class="eyebrow">Who We Are</p>
+                    <h2 class="section-heading">A Boutique Approach to Building</h2>
+                    <p>Aspen Grove Developments is a boutique, vertically-integrated residential design-builder in Winnipeg, Manitoba. We handle everything under one roof: architectural and interior design, construction and project management, post-occupancy care, and real estate services. The result is a seamless experience and an uncompromising standard of quality for every home we build.</p>
+                    <a href="about.html" class="text-link">
+                        Learn More
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+                <img class="about-img" src="https://aspengrovedevelopments.com/wp-content/uploads/2023/07/Cordova-DSC03740.jpg" alt="Aspen Grove luxury home interior" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section-cream">
+        <div class="container">
+            <p class="eyebrow reveal">What We Do</p>
+            <h2 class="section-heading reveal">Full-Service, Start to Finish</h2>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>
+                    </div>
+                    <div>
+                        <h3>Custom Design</h3>
+                        <p>Architectural and interior design tailored to your lifestyle.</p>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="0"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+                    </div>
+                    <div>
+                        <h3>Construction</h3>
+                        <p>Expert craftsmanship with meticulous attention to detail.</p>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="0"/><path d="M9 14l2 2 4-4"/></svg>
+                    </div>
+                    <div>
+                        <h3>Project Management</h3>
+                        <p>Transparent timelines, budgets, and communication throughout.</p>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                    </div>
+                    <div>
+                        <h3>Post Occupancy</h3>
+                        <p>Ongoing warranty support and care after you move in.</p>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <div>
+                        <h3>Real Estate</h3>
+                        <p>Lot acquisition and resale services for completed homes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="section section-white">
+        <div class="container">
+            <p class="eyebrow reveal">Our Work</p>
+            <h2 class="section-heading reveal">Building Inspiring Spaces</h2>
+            <div class="projects-grid">
+                <a href="gallery.html" class="project-card reveal">
+                    <img src="https://aspengrovedevelopments.com/wp-content/uploads/2025/12/Ash_Interior_DSC02027.jpg" alt="Ash project interior" loading="lazy">
+                    <div class="project-overlay"><span>Ash</span></div>
+                </a>
+                <a href="gallery.html" class="project-card reveal">
+                    <img src="https://aspengrovedevelopments.com/wp-content/uploads/2025/06/MONTROSE-2_A7405352.jpg" alt="Montrose 2 project" loading="lazy">
+                    <div class="project-overlay"><span>Montrose 2</span></div>
+                </a>
+                <a href="gallery.html" class="project-card reveal">
+                    <img src="https://aspengrovedevelopments.com/wp-content/uploads/2024/03/Oak_1_DSC02085_Featured.jpg" alt="Oak 1 project" loading="lazy">
+                    <div class="project-overlay"><span>Oak 1</span></div>
+                </a>
+            </div>
+            <div class="projects-cta reveal">
+                <a href="gallery.html" class="btn-secondary">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="testimonial">
+        <div class="container reveal">
+            <blockquote>"We had an exceptional experience working with Eric and the team at AspenGrove to design and build our family's dream home."</blockquote>
+            <cite>Bobby, Kyra &amp; Charlotte</cite>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="certs">
+        <div class="container">
+            <div class="certs-row reveal">
+                <img src="https://aspengrovedevelopments.com/wp-content/uploads/2024/02/Blanket_New_Logo_Home_Warranty_Color.jpg" alt="Blanket Home Warranty" loading="lazy">
+                <img src="https://aspengrovedevelopments.com/wp-content/uploads/2024/09/SECORlogo.png" alt="SECOR" loading="lazy">
+                <img src="https://aspengrovedevelopments.com/wp-content/uploads/2024/02/UDI-Logo.jpg" alt="UDI" loading="lazy">
+                <img src="https://aspengrovedevelopments.com/wp-content/uploads/2024/09/CHBALogo.png" alt="CHBA" loading="lazy">
+                <img src="https://aspengrovedevelopments.com/wp-content/uploads/2024/09/MHBA-Logo-Landscape.png" alt="MHBA" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+        <div class="container reveal">
+            <h2>Ready to Build Your Dream Home?</h2>
+            <a href="contact.html" class="btn-white">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="nav-logo" style="margin-bottom: var(--s-3);">
+                        <div class="nav-logo-mark">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 3L4 14h4v7h8v-7h4L12 3z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="nav-logo-name" style="color: var(--white);">Aspen Grove</div>
+                            <div class="nav-logo-sub">Developments</div>
+                        </div>
+                    </a>
+                    <p class="footer-brand-desc">Winnipeg's boutique, vertically-integrated residential design-builder. Full design, construction, project management, and real estate services.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/aspengrovedevelopments/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/aspengrovedevelopments/" target="_blank" rel="noopener" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/homebrandwpg/" target="_blank" rel="noopener" aria-label="HomeBrand Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Navigate</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Who We Are</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Brands</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">HomeBrand</a></li>
+                        <li><a href="#">Garnet Construction</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <p class="footer-contact-item"><a href="tel:+12042960649">204.296.0649</a></p>
+                    <p class="footer-contact-item"><a href="mailto:info@aspengrovedevelopments.com">info@aspengrovedevelopments.com</a></p>
+                    <p class="footer-contact-item">3676 Roblin Blvd<br>Winnipeg, MB R3R 0E1</p>
+                </div>
+            </div>
+            <div class="footer-bar">
+                &copy; 2026 Aspen Grove Developments. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button class="back-top" id="backTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <script>
+        /* Nav scroll shadow */
+        const nav = document.getElementById('nav');
+        const backTop = document.getElementById('backTop');
+
+        window.addEventListener('scroll', () => {
+            const y = window.scrollY;
+            nav.classList.toggle('scrolled', y > 40);
+            backTop.classList.toggle('visible', y > 600);
+        }, { passive: true });
+
+        /* Mobile menu toggle */
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+        });
+
+        /* Close mobile menu on link click */
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+            });
+        });
+
+        /* Back to top */
+        backTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        /* IntersectionObserver for .reveal fade-up */
+        const reveals = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+        reveals.forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspen Grove Developments | Private Preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: #faf9f6;
+            color: #1c1c1c;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            -webkit-font-smoothing: antialiased;
+        }
+        .gate {
+            text-align: center;
+            max-width: 400px;
+            padding: 24px;
+        }
+        .gate-icon {
+            width: 48px;
+            height: 48px;
+            background: #7d9a2f;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 32px;
+        }
+        .gate h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.8rem;
+            font-weight: 500;
+            margin-bottom: 12px;
+            letter-spacing: -0.02em;
+        }
+        .gate p {
+            font-size: 0.9rem;
+            color: #5c5c5c;
+            margin-bottom: 32px;
+            line-height: 1.6;
+        }
+        .gate-form {
+            display: flex;
+            gap: 8px;
+        }
+        .gate-input {
+            flex: 1;
+            padding: 14px 18px;
+            border: 1px solid #d4d4d4;
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            background: #fff;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        .gate-input:focus {
+            border-color: #7d9a2f;
+            box-shadow: 0 0 0 3px rgba(125,154,47,0.1);
+        }
+        .gate-input.error {
+            border-color: #dc6b6b;
+            animation: shake 0.4s ease;
+        }
+        .gate-btn {
+            padding: 14px 24px;
+            background: #7d9a2f;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+            white-space: nowrap;
+        }
+        .gate-btn:hover { background: #5f7623; }
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-6px); }
+            75% { transform: translateX(6px); }
+        }
+        .gate-footer {
+            margin-top: 48px;
+            font-size: 0.75rem;
+            color: #a8a8a8;
+        }
+    </style>
+</head>
+<body>
+    <div class="gate">
+        <div class="gate-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/>
+            </svg>
+        </div>
+        <h1>Private Preview</h1>
+        <p>This site is prepared exclusively for Aspen Grove Developments. Enter the password to continue.</p>
+        <form class="gate-form" onsubmit="return checkPass()">
+            <input type="password" class="gate-input" id="pw" placeholder="Password" autofocus autocomplete="off">
+            <button type="submit" class="gate-btn">Enter</button>
+        </form>
+        <div class="gate-footer">Prepared March 2026</div>
+    </div>
+    <script>
+        function checkPass() {
+            var input = document.getElementById('pw');
+            if (input.value.toLowerCase().trim() === 'sara') {
+                sessionStorage.setItem('ag_auth', '1');
+                window.location.href = 'pitch.html';
+            } else {
+                input.classList.add('error');
+                input.value = '';
+                input.placeholder = 'Try again';
+                setTimeout(function() { input.classList.remove('error'); }, 400);
+            }
+            return false;
+        }
+    </script>
+</body>
+</html>
