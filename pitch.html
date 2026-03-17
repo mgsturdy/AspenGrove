@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script>if(!sessionStorage.getItem("ag_auth"))window.location.href=window.location.pathname.includes("/c/")?"../gate.html":"gate.html";</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Brand Deserves Better | Aspen Grove Developments</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <style>
+        /* ============================================
+           DESIGN SYSTEM
+           Base unit: 8px
+           Type scale: 1.333 (Perfect Fourth)
+           Color: 60% cream/white, 30% charcoal, 10% green
+           ============================================ */
+
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            /* Spacing (8px base grid) */
+            --space-1: 4px;
+            --space-2: 8px;
+            --space-3: 12px;
+            --space-4: 16px;
+            --space-5: 24px;
+            --space-6: 32px;
+            --space-7: 48px;
+            --space-8: 64px;
+            --space-9: 96px;
+            --space-10: 128px;
+
+            /* Colors - 60/30/10 */
+            --cream: #faf9f6;
+            --cream-warm: #f5f3ee;
+            --white: #ffffff;
+            --charcoal: #1c1c1c;
+            --charcoal-soft: #2a2a2a;
+            --gray-700: #3d3d3d;
+            --gray-500: #6b6b6b;
+            --gray-400: #8a8a8a;
+            --gray-300: #b0b0b0;
+            --gray-200: #d9d9d9;
+            --gray-100: #ececec;
+            --green: #8fa63a;
+            --green-light: #a3b843;
+            --green-dark: #6b7d2b;
+            --green-muted: #dfe8c0;
+            --green-subtle: #f0f3e4;
+            --red-soft: #dc6b6b;
+            --red-bg: #fdf2f2;
+            --red-text: #9b2c2c;
+            --orange-soft: #d4923a;
+            --orange-bg: #fef8f0;
+            --orange-text: #8a5a1e;
+            --blue-soft: #5b8db8;
+            --blue-bg: #f0f5fa;
+            --blue-text: #2a5a82;
+
+            /* Typography - Perfect Fourth (1.333) */
+            --text-xs: 0.75rem;    /* 12px */
+            --text-sm: 0.85rem;    /* ~13.6px */
+            --text-base: 1rem;     /* 16px */
+            --text-md: 1.125rem;   /* 18px */
+            --text-lg: 1.333rem;   /* ~21px */
+            --text-xl: 1.777rem;   /* ~28px */
+            --text-2xl: 2.369rem;  /* ~38px */
+            --text-3xl: 3.157rem;  /* ~50px */
+
+            /* Fonts */
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-serif: 'Playfair Display', Georgia, serif;
+
+            /* Radius */
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-xl: 24px;
+
+            /* Shadows */
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.04);
+            --shadow-md: 0 4px 16px rgba(0,0,0,0.06);
+            --shadow-lg: 0 8px 32px rgba(0,0,0,0.08);
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: var(--font-sans);
+            background: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1080px;
+            margin: 0 auto;
+            padding: 0 var(--space-5);
+        }
+
+        /* ===== HERO - "The Elevation" approach ===== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: var(--space-10) var(--space-5);
+            position: relative;
+            background: var(--cream);
+        }
+
+        .hero-content { max-width: 720px; }
+
+        .hero-eyebrow {
+            font-size: var(--text-xs);
+            font-weight: 600;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--green);
+            margin-bottom: var(--space-5);
+        }
+
+        .hero h1 {
+            font-family: var(--font-serif);
+            font-size: var(--text-3xl);
+            font-weight: 500;
+            line-height: 1.12;
+            color: var(--charcoal);
+            margin-bottom: var(--space-5);
+            letter-spacing: -0.02em;
+        }
+
+        .hero h1 em {
+            font-style: italic;
+            color: var(--green);
+        }
+
+        .hero-subtitle {
+            font-size: var(--text-md);
+            color: var(--gray-500);
+            max-width: 540px;
+            margin: 0 auto var(--space-7);
+            line-height: 1.7;
+        }
+
+        .hero-scroll {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-2);
+            font-size: var(--text-sm);
+            font-weight: 500;
+            color: var(--gray-400);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .hero-scroll:hover { color: var(--charcoal); }
+
+        .hero-scroll svg {
+            animation: float 2.5s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(6px); }
+        }
+
+        /* ===== SECTION SHARED ===== */
+        .section { padding: var(--space-9) 0; }
+
+        .section-divider {
+            width: 48px;
+            height: 2px;
+            background: var(--green-muted);
+            margin-bottom: var(--space-6);
+        }
+
+        .section-eyebrow {
+            font-size: var(--text-xs);
+            font-weight: 600;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--green);
+            margin-bottom: var(--space-3);
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: var(--text-2xl);
+            font-weight: 500;
+            line-height: 1.15;
+            color: var(--charcoal);
+            margin-bottom: var(--space-4);
+            letter-spacing: -0.02em;
+        }
+
+        .section-subtitle {
+            font-size: var(--text-base);
+            color: var(--gray-500);
+            max-width: 520px;
+            line-height: 1.7;
+            margin-bottom: var(--space-8);
+        }
+
+        /* ===== STRENGTHS - lead with positives ===== */
+        .strengths { background: var(--white); }
+
+        .strengths-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--space-5);
+        }
+
+        @media (max-width: 768px) {
+            .strengths-grid { grid-template-columns: 1fr; }
+        }
+
+        .strength-card {
+            padding: var(--space-6);
+            border: 1px solid var(--gray-100);
+            border-radius: var(--radius-lg);
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .strength-card:hover {
+            border-color: var(--green-muted);
+            box-shadow: var(--shadow-md);
+        }
+
+        .strength-number {
+            font-family: var(--font-serif);
+            font-size: var(--text-2xl);
+            font-weight: 600;
+            color: var(--green);
+            line-height: 1;
+            margin-bottom: var(--space-3);
+        }
+
+        .strength-label {
+            font-size: var(--text-sm);
+            font-weight: 600;
+            color: var(--charcoal);
+            margin-bottom: var(--space-2);
+        }
+
+        .strength-desc {
+            font-size: var(--text-sm);
+            color: var(--gray-500);
+            line-height: 1.6;
+        }
+
+        /* ===== QUOTE HIGHLIGHT ===== */
+        .quote-section {
+            padding: var(--space-9) 0;
+            background: var(--charcoal);
+            text-align: center;
+        }
+
+        .quote-text {
+            font-family: var(--font-serif);
+            font-size: var(--text-xl);
+            font-style: italic;
+            color: rgba(255,255,255,0.9);
+            max-width: 640px;
+            margin: 0 auto var(--space-5);
+            line-height: 1.5;
+        }
+
+        .quote-attr {
+            font-family: var(--font-sans);
+            font-size: var(--text-sm);
+            color: var(--green-light);
+            font-weight: 500;
+            font-style: normal;
+        }
+
+        /* ===== OPPORTUNITIES (reframed issues) ===== */
+        .opportunities { background: var(--cream); }
+
+        .opps-intro {
+            font-size: var(--text-base);
+            color: var(--gray-500);
+            max-width: 560px;
+            line-height: 1.8;
+            margin-bottom: var(--space-7);
+        }
+
+        .opp-list { display: flex; flex-direction: column; gap: var(--space-4); }
+
+        .opp-card {
+            background: var(--white);
+            border: 1px solid var(--gray-100);
+            border-radius: var(--radius-md);
+            padding: var(--space-5) var(--space-6);
+            display: grid;
+            grid-template-columns: 48px 1fr auto;
+            align-items: start;
+            gap: var(--space-4);
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .opp-card:hover {
+            border-color: var(--gray-200);
+            box-shadow: var(--shadow-sm);
+        }
+
+        @media (max-width: 640px) {
+            .opp-card { grid-template-columns: 48px 1fr; }
+            .opp-tag-wrap { grid-column: 2; }
+        }
+
+        .opp-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--text-base);
+            font-weight: 700;
+        }
+
+        .opp-icon.high { background: var(--red-bg); color: var(--red-text); }
+        .opp-icon.medium { background: var(--orange-bg); color: var(--orange-text); }
+        .opp-icon.low { background: var(--blue-bg); color: var(--blue-text); }
+
+        .opp-title {
+            font-size: var(--text-base);
+            font-weight: 600;
+            color: var(--charcoal);
+            margin-bottom: var(--space-1);
+        }
+
+        .opp-desc {
+            font-size: var(--text-sm);
+            color: var(--gray-500);
+            line-height: 1.65;
+        }
+
+        .opp-tag {
+            display: inline-block;
+            padding: var(--space-1) var(--space-3);
+            border-radius: 100px;
+            font-size: var(--text-xs);
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+            white-space: nowrap;
+            align-self: start;
+            margin-top: var(--space-1);
+        }
+
+        .opp-tag.high { background: var(--red-bg); color: var(--red-text); }
+        .opp-tag.medium { background: var(--orange-bg); color: var(--orange-text); }
+        .opp-tag.low { background: var(--blue-bg); color: var(--blue-text); }
+
+        /* ===== COMPARISON ===== */
+        .comparison { background: var(--white); }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-5);
+        }
+
+        @media (max-width: 768px) {
+            .comparison-grid { grid-template-columns: 1fr; }
+        }
+
+        .comp-card {
+            border-radius: var(--radius-lg);
+            padding: var(--space-7);
+            border: 1px solid var(--gray-100);
+        }
+
+        .comp-card.before { background: var(--cream-warm); border-color: var(--gray-200); }
+        .comp-card.after { background: var(--green-subtle); border-color: var(--green-muted); }
+
+        .comp-label {
+            font-size: var(--text-xs);
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            margin-bottom: var(--space-6);
+        }
+
+        .comp-card.before .comp-label { color: var(--gray-400); }
+        .comp-card.after .comp-label { color: var(--green); }
+
+        .comp-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--space-3) 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .comp-row:last-child { border-bottom: none; }
+
+        .comp-row-label {
+            font-size: var(--text-sm);
+            color: var(--gray-500);
+        }
+
+        .comp-row-value {
+            font-size: var(--text-base);
+            font-weight: 700;
+        }
+
+        .comp-card.before .comp-row-value { color: var(--red-soft); }
+        .comp-card.after .comp-row-value { color: var(--green); }
+
+        /* ===== CTA ===== */
+        .cta-section {
+            padding: var(--space-10) 0;
+            text-align: center;
+            background: var(--cream);
+        }
+
+        .cta-title {
+            font-family: var(--font-serif);
+            font-size: var(--text-2xl);
+            font-weight: 500;
+            color: var(--charcoal);
+            margin-bottom: var(--space-4);
+            letter-spacing: -0.02em;
+        }
+
+        .cta-desc {
+            font-size: var(--text-md);
+            color: var(--gray-500);
+            max-width: 460px;
+            margin: 0 auto var(--space-7);
+            line-height: 1.7;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: var(--space-3);
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-2);
+            padding: var(--space-4) var(--space-6);
+            border-radius: 100px;
+            font-family: var(--font-sans);
+            font-size: var(--text-sm);
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.25s;
+            cursor: pointer;
+            border: none;
+            min-height: 48px; /* 44px+ touch target */
+        }
+
+        .btn-primary {
+            background: var(--green);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: var(--green-dark);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(143,166,58,0.25);
+        }
+
+        .btn-secondary {
+            background: var(--white);
+            color: var(--charcoal);
+            border: 1px solid var(--gray-200);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--gray-300);
+            background: var(--cream);
+        }
+
+        /* ===== FOOTER ===== */
+        .pitch-footer {
+            padding: var(--space-6) 0;
+            border-top: 1px solid var(--gray-100);
+            text-align: center;
+        }
+
+        .pitch-footer p {
+            font-size: var(--text-xs);
+            color: var(--gray-400);
+            letter-spacing: 0.03em;
+        }
+
+        /* ===== ANIMATIONS ===== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+    </style>
+</head>
+<body>
+
+    <!-- Hero: Lead with respect, not criticism -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-eyebrow">Prepared for Aspen Grove Developments</div>
+            <h1>Your homes are <em>extraordinary.</em> Your website should be too.</h1>
+            <p class="hero-subtitle">You've built a brand that clients rave about. We took a close look at your digital presence and found ways to make it match the quality of your craft.</p>
+            <a href="#strengths" class="hero-scroll">
+                See what we found
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10m0 0l4-4m-4 4L4 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Strengths: Lead with what's great about their brand -->
+    <section class="section strengths" id="strengths">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-divider"></div>
+                <div class="section-eyebrow">What You're Doing Right</div>
+                <h2 class="section-title">Your brand speaks for itself</h2>
+                <p class="section-subtitle">Before we talk about the website, let's talk about the business. The foundation is exceptional.</p>
+            </div>
+
+            <div class="strengths-grid">
+                <div class="strength-card reveal reveal-delay-1">
+                    <div class="strength-number">11</div>
+                    <div class="strength-label">Glowing Client Testimonials</div>
+                    <div class="strength-desc">Every single review praises your craftsmanship, communication, and project management. That's rare in this industry.</div>
+                </div>
+                <div class="strength-card reveal reveal-delay-2">
+                    <div class="strength-number">16+</div>
+                    <div class="strength-label">Completed Luxury Projects</div>
+                    <div class="strength-desc">A strong, growing portfolio of custom homes across Winnipeg, with expanding reach into other provinces and states.</div>
+                </div>
+                <div class="strength-card reveal reveal-delay-3">
+                    <div class="strength-number">6</div>
+                    <div class="strength-label">Industry Certifications</div>
+                    <div class="strength-desc">Blanket Warranty, SECOR, UDI, BBB, CHBA, and MHBA. Trust signals that most competitors don't have.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Quote -->
+    <section class="quote-section">
+        <div class="container reveal">
+            <blockquote>
+                <p class="quote-text">"We had an exceptional experience working with Eric and the team at AspenGrove to design and build our family's dream home."</p>
+                <cite class="quote-attr">Bobby, Kyra & Charlotte</cite>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Opportunities (not "issues") -->
+    <section class="section opportunities" id="opportunities">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-divider"></div>
+                <div class="section-eyebrow">Opportunities</div>
+                <h2 class="section-title">Where your website can catch up to your brand</h2>
+                <p class="opps-intro">Your current site does the job, but it's leaving visibility and leads on the table. Here are the areas where a refresh would have the biggest impact on attracting and converting your next client.</p>
+            </div>
+
+            <div class="opp-list">
+                <div class="opp-card reveal">
+                    <div class="opp-icon high">1</div>
+                    <div>
+                        <div class="opp-title">Missing Meta Description & Social Preview</div>
+                        <div class="opp-desc">When someone shares your site on social media or finds you on Google, there's no description or preview image. Potential clients see a blank card instead of your beautiful work.</div>
+                    </div>
+                    <div class="opp-tag-wrap"><span class="opp-tag high">High Impact</span></div>
+                </div>
+
+                <div class="opp-card reveal">
+                    <div class="opp-icon high">2</div>
+                    <div>
+                        <div class="opp-title">No Image Optimization</div>
+                        <div class="opp-desc">Your stunning project photos are served as large, uncompressed JPGs without lazy loading or modern formats. On mobile, this means your best work takes seconds to appear instead of being instant.</div>
+                    </div>
+                    <div class="opp-tag-wrap"><span class="opp-tag high">High Impact</span></div>
+                </div>
+
+                <div class="opp-card reveal">
+                    <div class="opp-icon high">3</div>
+                    <div>
+                        <div class="opp-title">Heavy Theme & Plugin Overhead</div>
+                        <div class="opp-desc">The Avada theme with Fusion Builder, Smart Slider 3, and jQuery add significant code weight. A purpose-built site would deliver the same design at a fraction of the load time.</div>
+                    </div>
+                    <div class="opp-tag-wrap"><span class="opp-tag high">High Impact</span></div>
+                </div>
+
+                <div class="opp-card reveal">
+                    <div class="opp-icon high">4</div>
+                    <div>
+                        <div class="opp-title">Missing Local Business Schema</div>
+                        <div class="opp-desc">You have 11 five-star testimonials, a physical address, phone number, and business hours, but none of this is structured for Google. You're invisible in local search results and knowledge panels.</div>
+                    </div>
+                    <div class="opp-tag-wrap"><span class="opp-tag high">High Impact</span></div>
+                </div>
+
+                <div class="opp-card reveal">
+                    <div class="opp-icon medium">5</div>
+                    <div>
+                        <div class="opp-title">Deprecated Analytics & Global reCAPTCHA</div>
+                        <div class="opp-desc">Universal Analytics (sunset 2024) is still running alongside GA4. reCAPTCHA loads on every page, not just the contact form. Both add unnecessary weight to every visit.</div>
+                    </div>
+                    <div class="opp-tag-wrap"><span class="opp-tag medium">Medium Impact</span></div>
+                </div>
+
+                <div class="opp-card reveal">
+                    <div class="opp-icon medium">6</div>
+                    <div>
+                        <div class="opp-title">Accessibility Gaps</div>
+                        <div class="opp-desc">Missing alt text on gallery images, no ARIA labels on the testimonial carousel, and icon-only links without labels. This affects both screen reader users and your SEO.</div>
+                    </div>
+                    <div class="opp-tag-wrap"><span class="opp-tag medium">Medium Impact</span></div>
+                </div>
+
+                <div class="opp-card reveal">
+                    <div class="opp-icon low">7</div>
+                    <div>
+                        <div class="opp-title">No CDN, Preconnect Hints, or Canonical Tags</div>
+                        <div class="opp-desc">Images served directly from WordPress without a CDN. No preconnect hints for third-party resources. Missing canonical URLs could cause duplicate content issues.</div>
+                    </div>
+                    <div class="opp-tag-wrap"><span class="opp-tag low">Optimization</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before / After -->
+    <section class="section comparison" id="comparison">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-divider"></div>
+                <div class="section-eyebrow">The Numbers</div>
+                <h2 class="section-title">Current site vs. what we built</h2>
+                <p class="section-subtitle">Same content. Same brand. Purpose-built for performance, search visibility, and conversions.</p>
+            </div>
+
+            <div class="comparison-grid reveal">
+                <div class="comp-card before">
+                    <div class="comp-label">Current Site</div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Est. Performance</span>
+                        <span class="comp-row-value">~50/100</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Page Weight</span>
+                        <span class="comp-row-value">~4.2 MB</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">HTTP Requests</span>
+                        <span class="comp-row-value">~65</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Est. Load Time</span>
+                        <span class="comp-row-value">~6s</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Local SEO Schema</span>
+                        <span class="comp-row-value">Partial</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Social Previews</span>
+                        <span class="comp-row-value">Missing</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Image Format</span>
+                        <span class="comp-row-value">JPG Only</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Mobile Experience</span>
+                        <span class="comp-row-value">Sluggish</span>
+                    </div>
+                </div>
+                <div class="comp-card after">
+                    <div class="comp-label">New Site</div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Est. Performance</span>
+                        <span class="comp-row-value">95+/100</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Page Weight</span>
+                        <span class="comp-row-value">~78 KB</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">HTTP Requests</span>
+                        <span class="comp-row-value">~8</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Est. Load Time</span>
+                        <span class="comp-row-value">~1.2s</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Local SEO Schema</span>
+                        <span class="comp-row-value">Complete</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Social Previews</span>
+                        <span class="comp-row-value">Full OG Tags</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Image Format</span>
+                        <span class="comp-row-value">Optimized</span>
+                    </div>
+                    <div class="comp-row">
+                        <span class="comp-row-label">Mobile Experience</span>
+                        <span class="comp-row-value">Instant</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Options -->
+    <section class="section" id="designs" style="background: var(--white);">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-divider"></div>
+                <div class="section-eyebrow">Three Directions</div>
+                <h2 class="section-title">We built three design options for you</h2>
+                <p class="section-subtitle" style="margin-bottom: var(--space-7);">Same content, same brand, same performance. Three different aesthetic directions. Pick the one that feels right.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-5);">
+                <a href="index-a.html" class="reveal" style="text-decoration: none; color: inherit; background: var(--cream); border: 1px solid var(--gray-100); border-radius: var(--radius-lg); overflow: hidden; transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s; display: block;">
+                    <div style="padding: var(--space-6);">
+                        <div style="font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--green); margin-bottom: var(--space-3);">Option A</div>
+                        <div style="font-family: var(--font-serif); font-size: var(--text-lg); font-weight: 500; color: var(--charcoal); margin-bottom: var(--space-3);">Editorial Minimalism</div>
+                        <p style="font-size: var(--text-sm); color: var(--gray-500); line-height: 1.7; margin-bottom: var(--space-5);">Full-bleed photography. No cards, no boxes. Services as large serif text with hover reveals. Inspired by high-end architecture firms.</p>
+                        <div style="font-size: var(--text-sm); font-weight: 600; color: var(--green); display: flex; align-items: center; gap: 6px;">
+                            View Option A
+                            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="index-b.html" class="reveal" style="text-decoration: none; color: inherit; background: var(--cream); border: 1px solid var(--gray-100); border-radius: var(--radius-lg); overflow: hidden; transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s; display: block; transition-delay: 0.1s;">
+                    <div style="padding: var(--space-6);">
+                        <div style="font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--green); margin-bottom: var(--space-3);">Option B</div>
+                        <div style="font-family: var(--font-serif); font-size: var(--text-lg); font-weight: 500; color: var(--charcoal); margin-bottom: var(--space-3);">Structured Editorial</div>
+                        <p style="font-size: var(--text-sm); color: var(--gray-500); line-height: 1.7; margin-bottom: var(--space-5);">Numbered service index with hairline dividers. Green accent borders. Tall portrait photography. Think annual report meets architecture monograph.</p>
+                        <div style="font-size: var(--text-sm); font-weight: 600; color: var(--green); display: flex; align-items: center; gap: 6px;">
+                            View Option B
+                            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="c/index.html" class="reveal" style="text-decoration: none; color: inherit; background: var(--cream); border: 1px solid var(--gray-100); border-radius: var(--radius-lg); overflow: hidden; transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s; display: block; transition-delay: 0.2s;">
+                    <div style="padding: var(--space-6);">
+                        <div style="font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--green); margin-bottom: var(--space-3);">Option C</div>
+                        <div style="font-family: var(--font-serif); font-size: var(--text-lg); font-weight: 500; color: var(--charcoal); margin-bottom: var(--space-3);">Multi-Page Site</div>
+                        <p style="font-size: var(--text-sm); color: var(--gray-500); line-height: 1.7; margin-bottom: var(--space-5);">Separate pages for Gallery, About, Careers, and Contact. Same structure as your current site but cleaner. Full 14-project gallery. Dedicated careers page with all 7 open positions.</p>
+                        <div style="font-size: var(--text-sm); font-weight: 600; color: var(--green); display: flex; align-items: center; gap: 6px;">
+                            View Option C
+                            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div style="text-align: center; margin-top: var(--space-7);">
+                <a href="https://aspengrovedevelopments.com" class="btn btn-secondary" target="_blank" rel="noopener">
+                    Compare with Current Site
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="pitch-footer">
+        <div class="container">
+            <p>Prepared for Aspen Grove Developments &middot; March 2026</p>
+        </div>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
